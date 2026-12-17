@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "contract_id": "TORSION_WEB_PUBLIC_ARTIFACT_V1",
-  "contract_sha256": "3FEF3F04ED0E44069FC9014C00870ECB386411FC3803D7F9E4D59C0E371D0D7D",
+  "contract_sha256": "1135E4A268014DA3E5D381FD7DC253E642E5F04FBE05036CA2DC1DA38090D102",
   "files": [
     {
       "path": "index.html",
-      "sha256": "432890F3E86013623CA77AAAAEC7018C0F71E791908CFE9491A7391C7A4B13A1",
-      "bytes": 32676,
+      "sha256": "34A04620604513CC2203015DE9BA95E8F69E3BC33CF6D87887214941059C3237",
+      "bytes": 32870,
       "mime": "text/html; charset=utf-8"
     },
     {
@@ -17,32 +17,32 @@
     },
     {
       "path": "en/index.html",
-      "sha256": "C38E0663A22FCE71EDDA546182E9315B2B0FA5030B287BDFF74288BE8495B0B6",
-      "bytes": 31733,
+      "sha256": "10D42F74981F7671A334AB5E64736BF65130912C55CAA8E580E849119BA7D440",
+      "bytes": 31933,
       "mime": "text/html; charset=utf-8"
     },
     {
       "path": "postura/index.html",
-      "sha256": "C1ACC927617F23448D82B8067CD58075519C22CF7D27E051E714123A47B2FF03",
-      "bytes": 9770,
+      "sha256": "427D557ECF662B5ECC541A23237BAD921DC8467E695A3D8A527B8060E3A91A0E",
+      "bytes": 9904,
       "mime": "text/html; charset=utf-8"
     },
     {
       "path": "en/posture/index.html",
-      "sha256": "0EFE816D9CE641B8B87F7F76C7D33627C07EEEE2AE2189A346756BC94A344E9A",
-      "bytes": 9702,
+      "sha256": "4561DAFA17150C7FF6E1BFE0565D472076C2B29016F39D3E3632E564929FB4FE",
+      "bytes": 9838,
       "mime": "text/html; charset=utf-8"
     },
     {
       "path": "ciencia/index.html",
-      "sha256": "91CA2BFB8F5B747D9B29C587F1F7BE3CA69A3BC32B5AA4146B8800E89545C7A7",
-      "bytes": 15529,
+      "sha256": "39645D9EBC8DE692DF58E786FB110DDC2348C605E3B29A4E7DD3BB60CD583951",
+      "bytes": 15540,
       "mime": "text/html; charset=utf-8"
     },
     {
       "path": "en/science/index.html",
-      "sha256": "43625E2EE77984281D8A26ACBDB9CD63A58F1053E3FB9B9ED15418217941605C",
-      "bytes": 13706,
+      "sha256": "AF284AF850D386F4F6BB9C0104A291BF08220CE16F48E938CEAC5C56EE4E4F17",
+      "bytes": 13719,
       "mime": "text/html; charset=utf-8"
     },
     {
@@ -71,14 +71,14 @@
     },
     {
       "path": "contacto/index.html",
-      "sha256": "1F94A790C214D5430ADF22F244485BDE3C37D4578586EA640D0F51E54453EAA6",
-      "bytes": 9639,
+      "sha256": "0F4C508655832EE07C8B092BE99D3ECB9DEF7A17512813EB0DAB14B4B18C2D7A",
+      "bytes": 9650,
       "mime": "text/html; charset=utf-8"
     },
     {
       "path": "en/contact/index.html",
-      "sha256": "F799FE755FEF888E027F1B963A0FEF3BAF016E003C4C9B197CCDE627005F14A6",
-      "bytes": 9542,
+      "sha256": "38E93DDD6B1171776E6FE9492CA0BA00050D6FA235FFDA3035509AE341FE6BFF",
+      "bytes": 9555,
       "mime": "text/html; charset=utf-8"
     },
     {
@@ -275,8 +275,8 @@
     },
     {
       "path": "assets/og-image.png",
-      "sha256": "92EA10CCF8AA13E05CB03F6408E5656302048D485856A2C4D9323C7BD0B88A87",
-      "bytes": 674499,
+      "sha256": "FBB8EB9BB6DF92A2AD97FD280D56039D4A7E67E555C29649EFF213B635149790",
+      "bytes": 549247,
       "mime": "image/png"
     },
     {
@@ -461,8 +461,8 @@
     },
     {
       "path": "llms.txt",
-      "sha256": "D0038AC9F36DB993419B6044389988D96462401F36AFC5826C1C568C55193E26",
-      "bytes": 4296,
+      "sha256": "22A0231D7BC15F0EFB85098786D0EF9D5F26B6623803DE3D5981FEBF69D89FD6",
+      "bytes": 4354,
       "mime": "text/plain; charset=utf-8"
     },
     {

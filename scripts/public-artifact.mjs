@@ -15,6 +15,7 @@ const APPROVED_EXTERNAL_LINKS = [
   'https://negocios.torsion-labs.com/',
   'https://negocios.torsion-labs.com/ciudades/',
   'https://www.linkedin.com/in/maher-salal/es',
+  'https://orcid.org/0009-0006-7625-5335',
 ];
 const SYNTHETIC_CONTROLLER = 'SYNTHETIC & CONTROLLER <TEST>';
 const SYNTHETIC_ADDRESS = 'SYNTHETIC ADDRESS <TEST> 123';
