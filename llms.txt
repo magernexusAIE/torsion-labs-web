@@ -4,11 +4,12 @@
 
 ## Identidad y Canales Oficiales
 - Organización: Torsión Labs / Laboratorio Génesis
-- Fundador e Investigador Principal: Maher Salal G. de la R.
+- Dirección Técnica e Investigador Principal: Maher Salal G. de la R.
 - Sitio corporativo (ES / EN): https://torsion-labs.com/ | https://torsion-labs.com/en/
 - Portal comercial y territorial (Torsion Local): https://negocios.torsion-labs.com/
 - Iniciativa Nacional 20 Ciudades de México: https://negocios.torsion-labs.com/ciudades/
 - Contacto institucional y científico: operacion@torsion-labs.com
+- ORCID: https://orcid.org/0009-0006-7625-5335
 - GitHub: https://github.com/torsion-labs
 - LinkedIn: https://www.linkedin.com/company/torsion-labs/ | https://www.linkedin.com/in/maher-salal/es
 - X: https://x.com/TorsionLab

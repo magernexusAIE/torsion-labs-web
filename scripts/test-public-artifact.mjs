@@ -76,7 +76,7 @@ function readSeoIdentity(html) {
 function validateSeoIdentity(data, description, profiles) {
   const graph = Array.isArray(data?.['@graph']) ? data['@graph'] : [data];
   const org = graph.find((node) => node?.['@type'] === 'Organization');
-  const orgProfiles = profiles.filter((p) => !p.includes('/in/maher-salal/'));
+  const orgProfiles = profiles.filter((p) => !p.includes('/in/maher-salal/') && !p.includes('orcid.org/'));
   if (!data || typeof data !== 'object' || Array.isArray(data) ||
       data['@context'] !== 'https://schema.org' || !org ||
       org['@id'] !== 'https://torsion-labs.com/#organization' || org.name !== 'Torsión Labs' ||
