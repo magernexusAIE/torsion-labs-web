@@ -131,8 +131,8 @@
     },
     {
       "path": "proyectos/torsion-local/index.html",
-      "sha256": "7842BCA05E51D7A7F6A65F6866C998243BD1C9D36897C1E0A1D2BE25BC5C3641",
-      "bytes": 17626,
+      "sha256": "5A052231D62435E17EF4C897852DEA68B5A87E4DCDCB852B27ACA87C3BABE666",
+      "bytes": 17723,
       "mime": "text/html; charset=utf-8"
     },
     {
@@ -173,8 +173,8 @@
     },
     {
       "path": "en/proyectos/torsion-local/index.html",
-      "sha256": "889B162351B6139DD5FE509E053D307C905F1AA18DAEE73A51FC6ABC1FF9FD90",
-      "bytes": 17255,
+      "sha256": "6BB28A7C4C5DEC0BF22BCF3F075085BB596FAFD5B208458F8FA197D095A17C4B",
+      "bytes": 17382,
       "mime": "text/html; charset=utf-8"
     },
     {
